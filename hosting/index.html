@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and manage files uploaded to Firebase Storage.">
+  <title>Uploaded Files | Mini Product Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">CS495 · Cloud Computing · Lab 5</p>
+        <h1>Uploaded Files</h1>
+        <p class="subtitle">Files uploaded from the Android application.</p>
+      </div>
+      <span class="live-indicator"><span></span> Live database</span>
+    </header>
+
+    <section class="panel" aria-labelledby="files-heading">
+      <div class="panel-heading">
+        <div>
+          <h2 id="files-heading">Download links</h2>
+          <p id="status" role="status">Connecting to Firebase…</p>
+        </div>
+        <span id="file-count" class="count">0 files</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">File name</th>
+              <th scope="col">Download</th>
+              <th scope="col">Uploaded</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody id="links-table-body">
+            <tr><td class="empty-state" colspan="4">Loading links…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>Mini Product Catalog · Firebase Realtime Database + Firebase Hosting</footer>
+  </main>
+</body>
+</html>
